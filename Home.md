@@ -56,7 +56,7 @@ Ping Pong Gang은 탁구 게임을 1:1 게임이나 토너먼트 게임을 실�
 <p align="center">
 
 👪 [협업은 이렇게 했어요!](https://github.com/42-Gang/project-wiki/wiki/Team)<br>
-🚀 트러블 슈팅
+🚀 [트러블 슈팅](https://github.com/42-Gang/project-wiki/wiki/Trouble-Shooting)
 
 </p>
 
