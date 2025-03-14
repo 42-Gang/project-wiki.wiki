@@ -54,9 +54,12 @@ Ping Pong Gang은 탁구 게임을 1:1 게임이나 토너먼트 게임을 실�
 | 유인영 | 넣고 싶은 페이지 넣기넣고 싶은 페이지 넣기넣고 싶은 페이지 넣기넣고 싶은 페이지 넣기넣고 싶은 페이지 넣기 |
 | 이정수 | 넣고 싶은 페이지 넣기넣고넣고 싶은 페이지 넣기넣고넣고 싶은 페이지 넣기넣고넣고 싶은 페이지 넣기넣고넣고 싶 |
 
-<br>
-👪 [협업은 이렇게 했어요!](https://github.com/42-Gang/project-wiki/wiki/Team)
+<p align="center">
+
+👪 [협업은 이렇게 했어요!](https://github.com/42-Gang/project-wiki/wiki/Team)<br>
 🚀 트러블 슈팅
+
+</p>
 
 ## 📚 학습과 성장의 기록
 
