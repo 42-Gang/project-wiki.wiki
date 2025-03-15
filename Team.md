@@ -14,7 +14,7 @@
 <tbody>
 <tr>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 13" src="https://github.com/user-attachments/assets/da849f6e-60a2-468a-88cd-405405d74c64" content-type-secured-asset="image/png"></td>
-<td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 04" src="https://github.com/user-attachments/assets/0c69c88d-a76d-4ee8-b958-00f4de8c3e9b" content-type-secured-asset="image/png"></td>
+<td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 04" src="https://github.com/user-attachments/assets/39f90834-f275-4686-95cb-4e7bf836f69c" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 55" src="https://github.com/user-attachments/assets/ea0254de-fdbd-47e4-8e8a-f0031acaa559" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 00" src="https://github.com/user-attachments/assets/11ba7fad-e59c-4a57-8454-f84d91f49df2" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/a39c5bad-7979-4703-8c86-0685fbd7ca81" content-type-secured-asset="image/png"></td>
