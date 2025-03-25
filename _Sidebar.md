@@ -5,6 +5,8 @@
             전체 회의록
         </summary>
         <ul>
+            <li><a href="https://github.com/42-Gang/project-wiki/wiki/03.12-%ED%9A%8C%EC%9D%98%EB%A1%9D">1주차 회의록</a></li>
+            <li><a href="https://github.com/42-Gang/project-wiki/wiki/03.19-%ED%9A%8C%EC%9D%98%EB%A1%9D">2주차 회의록</a></li>
         </ul>
     </details>
     <details>
