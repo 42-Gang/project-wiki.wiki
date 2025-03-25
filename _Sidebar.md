@@ -4,7 +4,14 @@
 <ul>
     <details>
         <summary>
-            Scrum
+            전체 회의록
+        </summary>
+        <ul>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            스크럼
         </summary>
         <ul>
         </ul>
@@ -23,17 +30,6 @@
 </ul>
 
 <h1>💬 회고록</h1>
-<ul>
-    <details>
-        <summary>
-            Scrum
-        </summary>
-        <ul>
-        </ul>
-    </details>
-</ul>
-
-<h1>💬 회의록</h1>
 <ul>
     <details>
         <summary>
