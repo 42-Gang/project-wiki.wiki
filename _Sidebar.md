@@ -1,5 +1,3 @@
-<h1><a href="#">Home</a><h1>
-
 <h1>♻️ 애자일</h1>
 <ul>
     <details>
