@@ -16,26 +16,31 @@ Ping Pong Gang은 탁구 게임을 1:1 게임이나 토너먼트 게임을 실�
   <tr>
     <td><b>Infra</b></td>
     <td>
-     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=로고이름&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Mariadb-003545?style=flat&logo=mariadb&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white"/></a>
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-     <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=로고이름&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/TS-3178C6?style=flat&logo=typescript&logoColor=white"/></a>
     </td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
     <td>
-     <img src="https://img.shields.io/badge/Fastify-339933?style=flat&logo=로고이름&logoColor=white"/></a>
-     <img src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=로고이름&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Fastify-339933?style=flat&logo=fastify&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=nodedotjs&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/TS-3178C6?style=flat&logo=typescript&logoColor=white"/></a>
+     <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white"/></a>
     </td>
   </tr>
 </table>
