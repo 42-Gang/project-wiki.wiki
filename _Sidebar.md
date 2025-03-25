@@ -1,12 +1,6 @@
 <h1><a href="#">Home</a><h1>
 
-<h1>Planning</h1>
-<ul>
-    <li><a>Skill spec</a></li>
-    <li><a>Skill spec</a></li>
-</ul>
-
-<h1>애자일</h1>
+<h1>♻️애자일</h1>
 <ul>
     <details>
         <summary>
@@ -17,7 +11,7 @@
     </details>
 </ul>
 
-<h1>트러블슈팅</h1>
+<h1>🧑‍🚒트러블슈팅</h1>
 <ul>
     <details>
         <summary>
@@ -28,7 +22,7 @@
     </details>
 </ul>
 
-<h1>회고록</h1>
+<h1>💬 회고록</h1>
 <ul>
     <details>
         <summary>
