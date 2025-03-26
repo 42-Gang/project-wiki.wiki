@@ -10,8 +10,11 @@
 </details>
 
 <h1>🧑‍🚒 트러블슈팅</h1>
+<h3>🐶 신웅비</h3>
 <ul>
-  <li>내용 준비 중...</li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/JS%EC%9D%98-this%EB%8A%94-%EB%8B%A4%EB%A5%B4%EB%8B%A4">
+       JS의 this는 다르다
+  </a></li>
 </ul>
 
 <h1>📘 학습공유</h1>
@@ -25,9 +28,6 @@
   </a></li>
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/Node%EB%8A%94-NGINX%EC%99%80-%EB%B9%84%EC%8A%B7%ED%95%98%EB%8B%A4%3F">
        Node는 NGINX와 비슷하다?
-  </a></li>
-  <li><a href="https://github.com/42-Gang/project-wiki/wiki/JS%EC%9D%98-this%EB%8A%94-%EB%8B%A4%EB%A5%B4%EB%8B%A4">
-       JS의 this는 다르다
   </a></li>
 </ul>
 
