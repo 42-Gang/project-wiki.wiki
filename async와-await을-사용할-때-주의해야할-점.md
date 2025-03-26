@@ -59,6 +59,25 @@ for (let i = 0; i < 1e9; i++) {
 
 I/O는 비동기로 넘겼지만, 바로 뒤에서 CPU 연산이 길게 이어지면 이벤트 루프가 막힘. 이 경우 Node.js의 구조적 장점이 사라진다. 워커 스레드나 별도 프로세스로 넘기는 것이 좋다.
 
-### 4. try/catch 남발
+### 4. Array.map, forEach에서는 await가 의도대로 작동하지 않는다
 
-`async/await`은 `try/catch`를 통해 예외를 잡는 구조다. 하지만 모든 함수마다 `try/catch`를 넣는 건 비용이 크다. 필요할 때만, 혹은 `.catch()` 체인을 활용하는 것도 방법이다.
+```javascript
+// ❌ 동작은 하지만 의도와 다를 수 있음
+items.map(async (item) => {
+  await processItem(item);
+});
+
+// 또는 forEach도 마찬가지
+items.forEach(async (item) => {
+  await processItem(item); // 이 await는 기다려지지 않음
+});
+```
+
+`map`과 `forEach`는 내부에서 `async` 콜백을 호출하더라도 해당 Promise를 기다리지 않는다. 따라서 병렬 처리를 하려면 `Promise.all()`과 함께 사용하거나, 반복문을 명시적으로 제어할 수 있는 `for...of`를 사용하는 것이 더 안전하다.
+
+```javascript
+// ✅ 병렬 처리 (정확히 기다림)
+await Promise.all(items.map(async (item) => {
+  await processItem(item);
+}));
+```
