@@ -20,6 +20,13 @@
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0%EA%B0%80-%EA%B0%80%EB%8A%A5%ED%95%9C%EB%8D%B0%EB%8F%84-Node.js%EB%8A%94-%EC%8B%B1%EA%B8%80%EC%8A%A4%EB%A0%88%EB%93%9C%3F!">
        비동기가 가능한데도 Node.js는 싱글스레드?!
   </a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/async%EC%99%80-await%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%A0-%EB%95%8C-%EC%A3%BC%EC%9D%98%ED%95%B4%EC%95%BC%ED%95%A0-%EC%A0%90">
+       async와 await을 사용할 때 주의해야할 점
+  </a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/Node%EB%8A%94-NGINX%EC%99%80-%EB%B9%84%EC%8A%B7%ED%95%98%EB%8B%A4%3F">
+       Node는 NGINX와 비슷하다?
+  </a></li>
+
 </ul>
 
 <h1>💬 회고록</h1>
