@@ -1,0 +1,64 @@
+## 서론
+
+Node.js로 개발을 하다 보면 `async`와 `await`는 정말 자주 사용된다. 처음에는 비동기 코드를 더 깔끔하게 쓸 수 있어서 좋았지만, 프로젝트가 커질수록 "정말 이게 성능에 문제는 없을까?"라는 의문이 들었다. 그래서 `async/await`의 작동 방식과 함께, 성능적으로 주의할 점들을 정리해보았다.
+
+## async/await은 어떻게 작동할까?
+
+`async` 함수는 항상 Promise를 반환한다. 그리고 `await`는 Promise가 resolve될 때까지 기다리는 것처럼 보이지만, 실제로는 해당 이후 코드를 **마이크로태스크 큐(Microtask Queue)** 에 등록해두고, 현재 실행 중인 스택이 끝난 후 실행된다.
+
+이 구조는 Node.js의 **이벤트 루프(Event Loop)** 와 깊은 관련이 있다. `await`는 코드 흐름을 잠깐 멈춘 뒤, 나중에 다시 이어서 실행되도록 만든다. 덕분에 콜백 지옥을 피하면서도 직관적인 비동기 코드를 작성할 수 있다.
+
+### 예시 코드:
+
+```javascript
+console.log('1');
+
+setTimeout(() => console.log('2'), 0);
+
+Promise.resolve().then(() => console.log('3'));
+
+(async () => {
+  console.log('4');
+  await null;
+  console.log('5');
+})();
+
+console.log('6');
+```
+
+출력 순서: `1, 4, 6, 3, 5, 2`
+
+## async/await을 사용할 때 주의할 점
+
+### 1. 반복문 안에서 await 사용은 직렬 처리
+
+```javascript
+// ❌ 비효율적인 예시
+for (const item of items) {
+  await processItem(item); // 하나 끝나면 다음 실행 → 느림
+}
+
+// ✅ 병렬 처리 예시
+await Promise.all(items.map(processItem));
+```
+
+`await`는 해당 작업이 끝날 때까지 멈추므로, 반복문 안에서 사용하면 직렬 처리가 된다. 성능이 중요한 경우 `Promise.all`로 묶어서 병렬 처리해야 한다.
+
+### 2. await 남발은 이벤트 루프를 끊는다
+
+`await`가 많아지면 자주 마이크로태스크 큐를 만들고 실행을 나눠서, 컨텍스트 스위칭이 잦아지고 성능 저하가 발생할 수 있다. 가능한 한 묶어서 처리하거나 최소화하는 것이 좋다.
+
+### 3. CPU 바운드 코드 앞뒤의 await은 주의
+
+```javascript
+await fs.promises.readFile('bigfile.txt');
+for (let i = 0; i < 1e9; i++) {
+  // 무거운 연산
+}
+```
+
+I/O는 비동기로 넘겼지만, 바로 뒤에서 CPU 연산이 길게 이어지면 이벤트 루프가 막힘. 이 경우 Node.js의 구조적 장점이 사라진다. 워커 스레드나 별도 프로세스로 넘기는 것이 좋다.
+
+### 4. try/catch 남발
+
+`async/await`은 `try/catch`를 통해 예외를 잡는 구조다. 하지만 모든 함수마다 `try/catch`를 넣는 건 비용이 크다. 필요할 때만, 혹은 `.catch()` 체인을 활용하는 것도 방법이다.
