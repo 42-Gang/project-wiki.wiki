@@ -6,7 +6,7 @@
 </details>
 <details>
   <summary><strong>스크럼</strong></summary>
-  - 내용 준비 중...
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/03%E2%80%9028-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">03‐28 백엔드 스크럼</a><br>
 </details>
 
 <h1>🧑‍🚒 트러블슈팅</h1>
