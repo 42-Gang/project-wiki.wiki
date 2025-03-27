@@ -15,6 +15,8 @@
        JS의 this는 다르다
   </a><br/>
 
+<h3>:hatched_chick: 이정수</h3>
+
 <h1>📘 학습공유</h1>
 <h3>🐶 신웅비</h3>
 - <a href="https://github.com/42-Gang/project-wiki/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0%EA%B0%80-%EA%B0%80%EB%8A%A5%ED%95%9C%EB%8D%B0%EB%8F%84-Node.js%EB%8A%94-%EC%8B%B1%EA%B8%80%EC%8A%A4%EB%A0%88%EB%93%9C%3F!">
@@ -26,6 +28,8 @@
 - <a href="https://github.com/42-Gang/project-wiki/wiki/Node%EB%8A%94-NGINX%EC%99%80-%EB%B9%84%EC%8A%B7%ED%95%98%EB%8B%A4%3F">
        Node는 NGINX와 비슷하다?
   </a><br/>
+
+<h3>:hatched_chick: 이정수</h3>
 
 <h1>💬 회고록</h1>
 <ul>
