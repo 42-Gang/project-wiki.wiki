@@ -44,6 +44,47 @@ await Promise.all(items.map(processItem));
 
 `await`는 해당 작업이 끝날 때까지 멈추므로, 반복문 안에서 사용하면 직렬 처리가 된다. 성능이 중요한 경우 `Promise.all`로 묶어서 병렬 처리해야 한다.
 
+시간 분석 예시
+
+```javascript
+const items = Array.from({ length: 1000 }, (_, i) => i);
+
+async function processItem(item) {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(`Processed item ${item}`);
+    }, 10); // 각 아이템 처리에 10ms 소요 가정
+  });
+}
+
+async function inefficientExample() {
+  console.time("Inefficient Example");
+  for (let i = 0; i < items.length; i++) {
+    await processItem(items[i]);
+  }
+  console.timeEnd("Inefficient Example");
+}
+
+async function parallelExample() {
+  console.time("Parallel Example");
+  await Promise.all(items.map(processItem));
+  console.timeEnd("Parallel Example");
+}
+
+async function testPerformance() {
+  await inefficientExample();
+  await parallelExample();
+}
+
+testPerformance();
+
+/* 결과
+Inefficient Example: 10.970s
+Parallel Example: 11.923ms 
+*/
+```
+걸린 시간을 보면 엄청나게 차이가 날 수 있다. 11ms가 걸릴 작업을 10초가 걸릴 작업으로 처리한다는 것은 디도스나 다름없다.
+
 ### 2. await 남발은 이벤트 루프를 끊는다
 
 `await`가 많아지면 자주 마이크로태스크 큐를 만들고 실행을 나눠서, 컨텍스트 스위칭이 잦아지고 성능 저하가 발생할 수 있다. 가능한 한 묶어서 처리하거나 최소화하는 것이 좋다.
