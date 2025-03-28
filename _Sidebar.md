@@ -17,6 +17,8 @@
 
 <h3>:hatched_chick: 이정수</h3>
 
+<h3>:coral: 유인영</h3>
+
 <h1>📘 학습공유</h1>
 <h3>🐶 신웅비</h3>
 - <a href="https://github.com/42-Gang/project-wiki/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0%EA%B0%80-%EA%B0%80%EB%8A%A5%ED%95%9C%EB%8D%B0%EB%8F%84-Node.js%EB%8A%94-%EC%8B%B1%EA%B8%80%EC%8A%A4%EB%A0%88%EB%93%9C%3F!">
@@ -30,6 +32,8 @@
   </a><br/>
 
 <h3>:hatched_chick: 이정수</h3>
+
+<h3>:coral: 유인영</h3>
 
 <h1>💬 회고록</h1>
 <ul>
