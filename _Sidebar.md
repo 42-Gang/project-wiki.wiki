@@ -8,6 +8,11 @@
   <summary><strong>스크럼</strong></summary>
   - <a href="https://github.com/42-Gang/project-wiki/wiki/03%E2%80%9028-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">03‐28 백엔드 스크럼</a><br>
   - <a href="https://github.com/42-Gang/project-wiki/wiki/03%E2%80%9029-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">03‐29 백엔드 스크럼</a><br>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9001-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐01 백엔드 스크럼</a><br>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9002-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐02 백엔드 스크럼</a><br>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9003-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐03 백엔드 스크럼</a><br>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9004-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐04 백엔드 스크럼</a><br>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9008-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐08 백엔드 스크럼</a><br>
 </details>
 
 <h1>🧑‍🚒 트러블슈팅</h1>
