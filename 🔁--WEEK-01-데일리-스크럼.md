@@ -12,14 +12,30 @@
        <li>redis, kafka 인터페이스 설계</li>
     </ul>
   </li>
-
-
+  <li>정수
+    <ul>
+        <li>PR 리뷰</li>
+       <li>인영님과 코드 공부</li>
+       <li>fastify 서버 통신 인터페이스 조사</li>
+    </ul>
+  </li>
 </ul>
 
 <h3>📋 오늘 할 일</h3>
 <ul>
-  <li>redis, kafka 인터페이스 구현 및 적용</li>
-  <li>boiler plate 코드 리펙토링</li>
+  <li>웅비
+    <ul>
+       <li>rdis, kafka 인터페이스 구현 및 적용</li>
+       <li>boiler plate 코드 리펙토링</li>
+    </ul>
+  </li>
+  <li>정수
+    <ul>
+       <li>got vs axios 사용법 및 성능 비교 (간단하게)</li>
+       <li>got 사용법 조사</li>
+       <li>[#14](https://github.com/42-Gang/fastify-boilerplate/issues/14)이슈 브랜치 파서 설정 시작</li>
+    </ul>
+  </li>
 </ul>
 
 </details>
