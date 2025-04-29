@@ -48,6 +48,6 @@
 <h1>💬 회고록</h1>
 <ul>
   <li>
-    <a href="https://github.com/42-Gang/project-wiki/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">1주차 (03.12 ~ 03.19)</a>
+    <a href="https://github.com/42-Gang/project-wiki/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">1주차 팀 회고</a>
   </li>
 </ul>
