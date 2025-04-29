@@ -19,6 +19,12 @@
        <li>fastify 서버 통신 인터페이스 조사</li>
     </ul>
   </li>
+  <li>인영
+    <ul>
+        <li>각자 공부한 내용 정수님과 공유</li>
+       <li>코드 분석</li>
+    </ul>
+  </li>
 </ul>
 
 <h3>📋 오늘 할 일</h3>
@@ -33,7 +39,13 @@
     <ul>
        <li>got vs axios 사용법 및 성능 비교 (간단하게)</li>
        <li>got 사용법 조사</li>
-       <li>[#14](https://github.com/42-Gang/fastify-boilerplate/issues/14)이슈 브랜치 파서 설정 시작</li>
+       <li><a href="https://github.com/42-Gang/fastify-boilerplate/issues/14">#14</a> 이슈 브랜치 파서 설정 시작</li>
+    </ul>
+  </li>
+  <li>인영
+    <ul>
+       <li>코드 분석 내용 공유 (13시)</li>
+       <li>친구 서버 API 개발 시작</li>
     </ul>
   </li>
 </ul>
