@@ -178,8 +178,8 @@
   </li>
   <li>인영
     <ul>
-       <li><a href="https://github.com/42-Gang/user-server/pull/3">PR</a> 리뷰</li>
-       <li>API 개발</li>
+       <li>✅<a href="https://github.com/42-Gang/user-server/pull/3">PR</a> 리뷰</li>
+       <li>✅ API 개발</li>
          <ul>
            <li>친구 요청 보내기 API</li>
            <li>친구 요청 거절 API</li>
