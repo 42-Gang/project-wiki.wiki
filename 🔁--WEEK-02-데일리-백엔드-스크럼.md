@@ -48,7 +48,7 @@
 
 </details>
 
-## 3월 29일 토요일
+## 4월 2일 수요일
 
 <details>
 <summary>세부 내용 보기</summary>
@@ -57,25 +57,25 @@
 <ul>
   <li>웅비
     <ul>
-        <li>✅ redis 설치</li>
-       <li>✅ redis 인터페이스 구현</li>
-       <li>✅ redis 연결 및 테스트 완료</li>
-       <li>👀 rdis, kafka 인터페이스 구현 및 적용</li>
-       <li>❌ boiler plate 코드 리펙토링</li>
+        <li>❌ 유저 서버 모든 API 구현</li>
+       <li>✅ boiler-plate 경로 수정</li>
     </ul>
   </li>
   <li>정수
     <ul>
-        <li>✅ got 사용법 조사</li>
-       <li>❌ got vs axios 사용법 및 성능 비교 (간단하게)</li>
-       <li>❌ <a href="https://github.com/42-Gang/fastify-boilerplate/issues/14">#14</a>이슈 브랜치 파서 설정 시작</li>
+        <li>👀 채팅 서버 이슈 정리 --> 웅비님과 공유</li>
+       <li>❌ 채팅 서버 API 구현</li>
     </ul>
   </li>
   <li>인영
     <ul>
-        <li>✅ 코드 분석 내용 공유 (13시)</li>
-       <li>코드 분석 부족한 부분 공부</li>
-       <li>❌ 친구 서버 API 개발 시작</li>
+        <li>❌ 깃 이슈 생성</li>
+       <li>👀 친구 서버: 친구 요청 보내고 수락/거절</li>
+         <ul>
+           <li>✅ service</li>
+           <li>❌ controller</li>
+           <li>❌ routes</li>
+         </ul>
     </ul>
   </li>
 </ul>
@@ -84,25 +84,21 @@
 <ul>
   <li>웅비
     <ul>
-       <li>kafka 설치</li>
-       <li>Socket.io 설정</li>
-       <li>프로젝트 리펙토링</li>
-       <li>auth 서버 셋팅</li>
+       <li>유저 서버 모든 API 구현</li>
+       <li>온라인 상태 확인 기능 구현</li>
     </ul>
   </li>
   <li>정수
     <ul>
-       <li>got 인터페이스 구현</li>
-       <li>got 적용 및 테스트</li>
+       <li>채팅 서버 이슈 웅비님과 공유</li>
+       <li>채팅 서버 API 구현: schema 정의</li>
+       <li>boiler-plate2 인증헤더 이름 변경 authorized -> x_authenticated</li>
     </ul>
   </li>
   <li>인영
     <ul>
-       <li>친구 서버 셋팅</li>
-         <ul>
-           <li>repository, controller, service, route 등 설정</li>
-           <li>간단한 API 테스트</li>
-         </ul>
+       <li>깃 이슈 생성</li>
+       <li>친구 서버: 친구 요청 보내고/수락/거절 controller, routes</li>
     </ul>
   </li>
 </ul>
