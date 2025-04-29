@@ -101,3 +101,66 @@
 </ul>
 
 </details>
+
+## 4월 10일 목요일
+
+<details>
+<summary>세부 내용 보기</summary>
+
+<h3>🧐 어제 한 일</h3>
+<ul>
+  <li>웅비
+    <ul>
+        <li>✅ 회원가입 API 구현</li>
+        <li>✅ 회원가입, 로그인 테스트 코드 작성</li>
+        <li>✅ 이메일 인증 요청 API</li>
+    </ul>
+  </li>
+  <li>정수
+    <ul>
+        <li>❌채팅서버 #2 이슈 Socket io 관련 로직(kafka 제외), PR 올리기</li>
+         <ul>
+           <li>socket join 구현하기</li>
+           <li>채팅 주고받기</li>
+         </ul>
+    </ul>
+  </li>
+  <li>인영
+    <ul>
+       <li>✅ 친구 서버, 유저 서버 통합</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>📋 오늘 할 일</h3>
+<ul>
+  <li>웅비
+    <ul>
+       <li>엑세스 토큰 재발급 API</li>
+       <li>엑세스 토큰 검증 API</li>
+       <li>로그아웃 API</li>
+       <li>인증 관련 테스팅</li>
+       <li>유저 관련 테스트코드 작성</li>
+       <li>OAuth 관련 API</li>
+    </ul>
+  </li>
+  <li>정수
+    <ul>
+       <li>채팅서버 #2 이슈 Socket io 관련 로직, PR 올리기</li>
+          <ul>
+           <li>socket join 구현하기</li>
+           <li>채팅 주고받기</li>
+         </ul>
+    </ul>
+  </li>
+  <li>인영
+    <ul>
+       <li>웅비 님 PR 확인</li>
+       <li>통합을 위한 신규 브랜치 생성 -> PR 올리기</li>
+       <li>친구목록 조회</li>
+       <li>친구 기능 테스트 코드 작성</li>
+    </ul>
+  </li>
+</ul>
+
+</details>
