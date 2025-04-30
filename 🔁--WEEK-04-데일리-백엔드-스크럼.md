@@ -33,7 +33,7 @@
     <ul>
       <li><s>구글 Oauth 로직된 버전으로 구현</s> →보류</li>
       <li>모든 페이지에 서버통신 로직적용. (useEffect)</li>
-      <li>[Socket.](http://socket.io/)io 사용법 공부 및 적용 테스트 → mock server만들어서 테스트 (바로 내일부터 적용 가능한 정도 수준으로)</li>
+      <li>Socket.io 사용법 공부 및 적용 테스트 → mock server만들어서 테스트 (바로 내일부터 적용 가능한 정도 수준으로)</li>
    </ul>
   </li>
 
