@@ -178,7 +178,6 @@
   <li>정수
     <ul>
        <li>kafka topic 메세지에 타입 추가</li>
-       <li>채팅 관련  기능 테스트 (kafka 이벤트 처리 및 생성, mariadb 데이터 등)</li>
     </ul>
   </li>
 
