@@ -222,3 +222,113 @@
 </ul>
 
 </details>
+
+## 4월 18일 금요일
+
+<details>
+<summary>세부 내용 보기</summary>
+
+<h2>프론트엔드</h2>
+
+<h3>🧐 어제 한 일</h3>
+<ul>
+
+  <li>예은
+    <ul>
+      <li>모든 페이지에 서버통신 로직적용. (useEffect) ← 이게 중요</li>
+      <li>✅ Socket.io 사용법 공부 및 적용 테스트 → mock server만들어서 테스트 (바로 내일부터 적용 가능한 정도 수준으로)</li>
+   </ul>
+  </li>
+
+  <li>혜주
+    <ul>
+       <li>✅Register 페이지에서 입력값을 useEffect를 사용하여 잘 받아오도록 구현하기</li>
+       <li>✅Setting 페이지에서 입력값을 useEffect를 사용하여 잘 받아오도록 구현하기</li>
+       <li>✅history 페이지에서 입력값을 받아오도록 구현하기</li>
+       <li>❌friend list 페이지에서 입력값을 받아오도록 구현하기</li>
+       <li><s>game 페이지에서 입력값을 받아오도록 구현하기 ← X 게임 제외</s></li>
+    </ul>
+  </li>
+
+</ul>
+
+<h3>📋 오늘 할 일</h3>
+<ul>
+  <li>예은
+    <ul>
+      <li>차단 API 적용</li>
+      <li>친구 페이지 관련 페이지 완성</li>
+   </ul>
+  </li>
+
+  <li>혜주
+    <ul>
+       <li>friend list 페이지에서 입력값을 받아오도록 구현하기</li>
+    </ul>
+  </li>
+
+</ul>
+
+<h2>백엔드</h2>
+
+<h3>🧐 어제 한 일</h3>
+<ul>
+
+  <li>웅비
+      <li>❌ 게임서버 개발환경 어떻게 할지 설계</li>
+      <li>❌ 게임서버 개발 진행 (큰 틀부터 잡는거)</li>
+      <li>✅ 유저 온라인 상태 확인 기능 수정 (유저서버 친구서버 통합 이후 수정사항 생김)</li>
+      <li>❌ 프론트, 백 통합 테스트 환경 구성</li>
+  </li>
+
+  <li>정수
+    <ul>
+       <li>swagger 문서에 에러도 포함할 수 있도록 변경 (유저, 인증, 채팅)</li>
+       <li>✅ 채팅 서버 redis adaptor 적용</li>
+       <li>✅ 채팅 서버 kafka 이벤트 처리</li>
+    </ul>
+  </li>
+
+  <li>인영
+    <ul>
+       <li>✅ 친구 목록 조회 기능 수정, 내게 온 친구요청 조회, 친구 관계 조회 API 구현 및 테스트코드 작성</li>
+       <li>✅ 친구관련 api에 kafka작업 (이벤트를 발생시키기)</li>
+    </ul>
+  </li>
+</ul>
+
+</ul>
+
+<h3>📋 오늘 할 일</h3>
+
+<ul>
+
+  <li>웅비
+    <ul>
+      <li>친구 검색시 관계 표시</li>
+      <li>배포환경 셋팅 &프론트와 테스팅</li>
+   </ul>
+  </li>
+
+  <li>정수
+    <ul>
+       <li>kafka PR 생성</li>
+      <ul>
+         <li>start consume 추가할 위치 수정</li>
+      </ul>
+       <li>소켓 message 응답에 nickname 추가</li>
+       <li>error 응답 api 수정</li>
+       <li>환경변수 처리</li>
+    </ul>
+  </li>
+
+  <li>인영
+    <ul>
+       <li>친구 목록 조회 기능 PR 올리기</li>
+       <li>notion에 internal API 표시</li>
+    </ul>
+  </li>
+
+</ul>
+
+</details>
