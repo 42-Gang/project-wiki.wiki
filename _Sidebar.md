@@ -57,3 +57,13 @@
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">4주차 팀 회고</a></li>
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">5주차 팀 회고</a></li>
 </ul>
+
+<h1>📗 회의록</h1>
+<ul>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-03.12-%EC%8A%A4%EB%AA%B0%ED%86%A1-&-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">03.12 스몰톡 & 프로젝트 목표 브레인스토밍</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-03.19-%EC%8A%A4%EB%AA%B0%ED%86%A1-&-%ED%8C%80-%EA%B7%9C%EC%B9%99-%EC%A0%95%ED%95%98%EA%B8%B0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">03.19 스몰톡 & 팀 규칙 정하기 & 목표 정하기</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.01-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">04.01 진행 상황 공유 & 목표 정하기</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.08--%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0">04.08 진행 상황 공유</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.15-%ED%94%BC%EB%93%9C%EB%B0%B1-&-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">04.15 피드백 & 진행 상황 공유 & 목표 정하기</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.22-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">04.22 진행 상황 공유 & 목표 정하기</a></li>
+</ul>
