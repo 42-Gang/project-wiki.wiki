@@ -67,3 +67,10 @@
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.15-%ED%94%BC%EB%93%9C%EB%B0%B1-&-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">04.15 피드백 & 진행 상황 공유 & 목표 정하기</a></li>
   <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%93%97-04.22-%EC%A7%84%ED%96%89-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0-&-%EB%AA%A9%ED%91%9C-%EC%A0%95%ED%95%98%EA%B8%B0">04.22 진행 상황 공유 & 목표 정하기</a></li>
 </ul>
+
+<h1>🔁 데일리 스크럼</h1>
+<ul>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%94%81--WEEK-01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차 백엔드 스크럼</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%94%81--WEEK-02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차 백엔드 스크럼</a></li>
+  <li><a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%94%81--WEEK-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차 백엔드 스크럼</a></li>
+</ul>
