@@ -1,4 +1,4 @@
-## 4월 16일 수요일
+# 4월 16일 수요일
 
 <details>
 <summary>세부 내용 보기</summary>
@@ -117,7 +117,7 @@
 
 </details>
 
-## 4월 17일 목요일
+# 4월 17일 목요일
 
 <details>
 <summary>세부 내용 보기</summary>
@@ -223,7 +223,7 @@
 
 </details>
 
-## 4월 18일 금요일
+# 4월 18일 금요일
 
 <details>
 <summary>세부 내용 보기</summary>
