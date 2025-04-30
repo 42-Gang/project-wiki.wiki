@@ -1,22 +1,3 @@
-<h1>♻️ 애자일</h1>
-<details>
-  <summary><strong>전체 회의록</strong></summary>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/03.12-%ED%9A%8C%EC%9D%98%EB%A1%9D">1주차 회의록</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/03.19-%ED%9A%8C%EC%9D%98%EB%A1%9D">2주차 회의록</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04.01-%ED%9A%8C%EC%9D%98%EB%A1%9D">3주차 회의록</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04.08-%ED%9A%8C%EC%9D%98%EB%A1%9D">4주차 회의록</a><br>
-</details>
-<details>
-  <summary><strong>스크럼</strong></summary>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/03%E2%80%9028-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">03‐28 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/03%E2%80%9029-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">03‐29 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9001-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐01 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9002-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐02 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9003-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐03 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9004-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐04 백엔드 스크럼</a><br>
-  - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9008-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐08 백엔드 스크럼</a><br>
-</details>
-
 <h1>👨‍👩‍👧‍👦 팀 정보</h1>
   - <a href="https://github.com/42-Gang/project-wiki/wiki/Team">저희 팀을 소개합니다!</a><br>
 
