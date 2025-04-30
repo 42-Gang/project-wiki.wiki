@@ -18,6 +18,7 @@
 </details>
 
 <h1>👮🏻 팀 규칙</h1>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/Team">저희 팀을 소개합니다!</a><br>
   - <a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%91%AE%F0%9F%8F%BB-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a><br>
 </details>
 
