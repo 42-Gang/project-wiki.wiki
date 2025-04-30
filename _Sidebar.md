@@ -17,6 +17,10 @@
   - <a href="https://github.com/42-Gang/project-wiki/wiki/04%E2%80%9008-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%81%AC%EB%9F%BC">04‐08 백엔드 스크럼</a><br>
 </details>
 
+<h1>👮🏻 팀 규칙</h1>
+  - <a href="https://github.com/42-Gang/project-wiki/wiki/%F0%9F%91%AE%F0%9F%8F%BB-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a><br>
+</details>
+
 <h1>🧑‍🚒 트러블슈팅</h1>
 <h3>🐶 신웅비</h3>
 - <a href="https://github.com/42-Gang/project-wiki/wiki/JS%EC%9D%98-this%EB%8A%94-%EB%8B%A4%EB%A5%B4%EB%8B%A4">
