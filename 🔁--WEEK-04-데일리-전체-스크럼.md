@@ -116,3 +116,109 @@
 </ul>
 
 </details>
+
+## 4월 17일 목요일
+
+<details>
+<summary>세부 내용 보기</summary>
+
+<h2>프론트엔드</h2>
+
+<h3>🧐 어제 한 일</h3>
+<ul>
+
+  <li>예은
+    <ul>
+      <li>❌ 모든 페이지에 서버통신 로직적용. (useEffect)</li>
+      <li>❌ Socket.io 사용법 공부 및 적용 테스트 → mock server만들어서 테스트 (바로 내일부터 적용 가능한 정도 수준으로)</li>
+      <li>❌ Chat server와의 webSocket 연결 (mockServer 연결 완료)</li>
+   </ul>
+  </li>
+
+  <li>혜주
+    <ul>
+       <li>✅ accesstoken 만료와 refreshtoken 만료시 어떻게 동작하는지에 대해서 자세하게 구현하기</li>
+       <li>❌ Register 페이지에서 입력값을 useEffect를 사용하여 잘 받아오도록 구현하기</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>📋 오늘 할 일</h3>
+<ul>
+  <li>예은
+    <ul>
+      <li>모든 페이지에 서버통신 로직적용. (useEffect) ← 이게 중요</li>
+      <li>Socket.io 사용법 공부 및 적용 테스트 → mock server만들어서 테스트 (바로 내일부터 적용 가능한 정도 수준으로)</li>
+   </ul>
+  </li>
+
+  <li>혜주
+    <ul>
+       <li>Register 페이지에서 입력값을 useEffect를 사용하여 잘 받아오도록 구현하기</li>
+       <li>Setting 페이지에서 입력값을 useEffect를 사용하여 잘 받아오도록 구현하기</li>
+       <li>history 페이지에서 입력값을 받아오도록 구현하기</li>
+       <li>friend list 페이지에서 입력값을 받아오도록 구현하기</li>
+       <li><s>game 페이지에서 입력값을 받아오도록 구현하기 ← X 게임 제외</s></li>
+    </ul>
+  </li>
+
+</ul>
+
+<h2>백엔드</h2>
+
+<h3>🧐 어제 한 일</h3>
+<ul>
+
+  <li>웅비
+      <li>✅ 게임서버 아키텍처 설계</li>
+      <li>✅ 유저서버 관련 테스트코드 작성</li>
+  </li>
+
+  <li>정수
+    <ul>
+       <li>✅ 채팅서버 피드백 반영 후 인영님께 승인 받기</li>
+       <li>❌ swagger 문서에 에러도 포함할 수 있도록 변경 (유저, 인증, 채팅)</li>
+    </ul>
+  </li>
+
+  <li>인영
+    <ul>
+       <li>✅ 친구 목록 조회 API 구현</li>
+       <li>✅ 친구 목록 조회 API 테스트코드 작성</li>
+    </ul>
+  </li>
+</ul>
+
+</ul>
+
+<h3>📋 오늘 할 일</h3>
+
+<ul>
+
+  <li>웅비
+    <ul>
+      <li>게임서버 개발환경 어떻게 할지 설계</li>
+      <li>게임서버 개발 진행 (큰 틀부터 잡는거)</li>
+      <li>유저 온라인 상태 확인 기능 수정 (유저서버 친구서버 통합 이후 수정사항 생김)</li>
+      <li>프론트, 백 통합 테스트 환경 구성</li>
+   </ul>
+  </li>
+
+  <li>정수
+    <ul>
+       <li>swagger 문서에 에러도 포함할 수 있도록 변경 (유저, 인증, 채팅)</li>
+       <li>채팅 서버 redis adaptor 적용</li>
+       <li>채팅 서버 kafka 이벤트 처리</li>
+    </ul>
+  </li>
+
+  <li>인영
+    <ul>
+       <li>친구 목록 조회 기능 수정, 내게 온 친구요청 조회 API 구현</li>
+       <li>친구관련 api에 kafka작업 (이벤트를 발생시키기)</li>
+    </ul>
+  </li>
+
+</ul>
+
+</details>
