@@ -1,5 +1,5 @@
 
-## 👨‍👩‍👧‍👦 팀원을 소개합니다!
+## 👨‍👩‍👧‍👦 저희 팀을 소개합니다!
 <p align="center">
 <table role="table">
 <thead>
