@@ -19,7 +19,7 @@
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 55" src="https://github.com/user-attachments/assets/bbee388c-28a8-4688-8073-a9efcf7aa4da" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 00" src="https://github.com/user-attachments/assets/d3fec75e-0147-49cc-9326-aa2e18d0e0bc" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/a39c5bad-7979-4703-8c86-0685fbd7ca81" content-type-secured-asset="image/png"></td>
-<td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/3ac48984-9fc6-4f53-897f-43d2618c2ea6" content-type-secured-asset="image/png"></td>
+<td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/dbbac79e-0ce8-4ac0-8cd8-353965fa2f07" content-type-secured-asset="image/png"></td>
 </tr>
 <tr>
 <td align="center"><strong><code>BE</code></strong></td>
