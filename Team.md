@@ -9,6 +9,7 @@
 <th align="center"><a href="https://github.com/cherrynuna">유인영</a></th>
 <th align="center"><a href="https://github.com/JeongSu0880">이정수</a></th>
 <th align="center"><a href="https://github.com/HJ0311">한혜주</a></th>
+<th align="center"><a href="https://github.com/HJ0311">이학</a></th>
 </tr>
 </thead>
 <tbody>
@@ -18,12 +19,14 @@
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 55" src="https://github.com/user-attachments/assets/bbee388c-28a8-4688-8073-a9efcf7aa4da" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 41 00" src="https://github.com/user-attachments/assets/d3fec75e-0147-49cc-9326-aa2e18d0e0bc" content-type-secured-asset="image/png"></td>
 <td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/a39c5bad-7979-4703-8c86-0685fbd7ca81" content-type-secured-asset="image/png"></td>
+<td align="center"><img width="204" alt="스크린샷 2024-10-29 오후 11 40 31" src="https://github.com/user-attachments/assets/3ac48984-9fc6-4f53-897f-43d2618c2ea6" content-type-secured-asset="image/png"></td>
 </tr>
 <tr>
 <td align="center"><strong><code>BE</code></strong></td>
 <td align="center"><strong><code>FE</code></strong></td>
 <td align="center"><strong><code>BE</code></strong></td>
 <td align="center"><strong><code>BE</code></strong></td>
+<td align="center"><strong><code>FE</code></strong></td>
 <td align="center"><strong><code>FE</code></strong></td>
 </tr>
 </tbody>
